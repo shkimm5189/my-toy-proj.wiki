@@ -9,11 +9,11 @@
 네트워크 (기본) Http/https protocol  
 MSA Native
 Cloud / On-Premise Server
-
+```
              Web Application Server  
 Web Server - Web Application Server  - DB Server
              Web Application Server
-
+```
 
 
 TO-DO
@@ -24,12 +24,26 @@ TO-DO
 
 ---
 # Tool - FullStack
+
 IDE : Intellij
+
 Framework : Spring Boot(Version), JAVA(version), JS(React)-> BootStrap
-DB : MySQL(8.0) 
+
+DB : MySQL(8.0)  
+
 Server : Linux 
+
 Container : Docker, K8s
+
 Deploy : jenkins
+
+안다는 말은 남한테 설명 / 아무것도 안보고
+
+Jin : JAVA 빌드 과정  
+Liam : MVC, OOP
+Down : SOLID (객체 지향 설계 5원칙)
+
+
 
 
 
