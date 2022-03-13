@@ -44,6 +44,28 @@ Liam : MVC, OOP
 Down : SOLID (객체 지향 설계 5원칙)
 
 
+---
+리눅스
+```
+1. WSL -> Ubuntu 20.0.4
+   MySQL 5.7 CLI
+
+2. 시나리오 정하기 
+> 1. 판매자가 물건을 등록
+> 2. 구매자가 (1에서)등록된 물건 구매하는 방법 (결제는 Offline)
+
+```
+
+DB 논리 구현 끝나면 물리적 구현하고
+-> 화면 기획서 
+-> 개발 (화면 토대로 어떤 API가필요한지) ->.war (WAS)  
+-> container(docker image) 
+-> httpd(container) - WAS(container) - DB(container)  - ex) AWS (공용으로 접근할수있는) k8s 
+
+
+
+
+    
 
 
 
